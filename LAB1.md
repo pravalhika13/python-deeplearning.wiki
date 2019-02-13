@@ -41,3 +41,19 @@ Output Sniplet:
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output3.PNG?raw=true)
 
+Task 4
+
+ Given a string, find the longest substring without repeating characters along with the length.
+ Input: "pwwkew"Output: wke,3
+
+Code Sniplet:
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code4.1.PNG?raw=true)
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code4.2.PNG?raw=true)
+
+Output Sniplet:
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output4.PNG?raw=true)
+
+
