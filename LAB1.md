@@ -28,4 +28,8 @@ Output Sniplet:
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output2.PNG?raw=true)
 
+Task 3
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code3.1.PNG?raw=true)
+
 
