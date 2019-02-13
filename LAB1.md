@@ -16,4 +16,16 @@ Next we have deposited,withdrawed and the displayed the current amount in our ac
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output1.2.PNG?raw=true)
 
+Task2
+OBJECTIVE:
+Suppose you have a list of tuples as follows:[( ‘John’, (‘Physics’, 80)) , (‘ Daniel’, (‘Science’, 90)), (‘John’, (‘Science’, 95)), (‘Mark’,(‘Maths’, 100)), (‘Daniel’, (’History’, 75)), (‘Mark’, (‘Social’, 95))]Create a dictionary with keys as names and values as list of (subjects, marks) in sorted order.{John : [(‘Physics’, 80), (‘Science’, 95)]Daniel : [ (’History’, 75), (‘Science’, 90)]Mark : [ (‘Maths’, 100), (‘Social’, 95)]}
+
+Code Sniplet:
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code2.PNG?raw=true)
+
+Output Sniplet:
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output2.PNG?raw=true)
+
 
