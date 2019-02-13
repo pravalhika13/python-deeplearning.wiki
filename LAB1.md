@@ -29,7 +29,15 @@ Output Sniplet:
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output2.PNG?raw=true)
 
 Task 3
+Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending both the classes.Also find the list of students who are not common in both the classes. Print the both lists. Consider accepting the input from the console for list of students that belong to class “Python” and class “Web Application”.
+
+Code Sniplet:
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code3.1.PNG?raw=true)
 
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code3.2.PNG?raw=true)
+
+Output Sniplet:
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output3.PNG?raw=true)
 
