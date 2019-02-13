@@ -82,3 +82,5 @@ Task 6:
 OUTPUT:
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/out5.PNG)
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code6.x)
