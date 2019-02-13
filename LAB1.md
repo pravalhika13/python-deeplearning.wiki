@@ -42,6 +42,9 @@ We have to take a list of Tuples and create a Dictionary with keys as names and 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output2.PNG?raw=true)
 
 ### Task 3
+
+### OBJECTIVE
+
 We have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending both the classes.Also find the list of students who are not common in both the classes. Print the both lists. 
 
 ### CODE SCREENSHOTS
@@ -56,7 +59,9 @@ We have a list of students who are attending class "Python" and another list of 
 
 ### Task 4
 
- Given a string, find the longest substring without repeating characters along with the length.
+### OBJECTIVE
+
+Given a string, find the longest substring without repeating characters along with the length.
 
 ### CODE SCREENSHOTS
 
@@ -69,6 +74,11 @@ We have a list of students who are attending class "Python" and another list of 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output4.PNG?raw=true)
 
 ### Task 5:
+
+### OBJECTIVE
+Write a python program to create any one of the following management systems.
+1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)
+2. Library Management System(eg: Student, Book, Faculty, Department etc.)
 
 ### CODE SCREENSHOTS:
 
@@ -85,6 +95,9 @@ We have a list of students who are attending class "Python" and another list of 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/out6.PNG?raw=true)
 
 ### Task 6:
+
+### OBJECTIVE
+Program a code which download a webpage contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file. 
 
 ### CODE SCREENSHOTS
 
