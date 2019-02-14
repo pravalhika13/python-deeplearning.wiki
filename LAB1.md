@@ -1,6 +1,6 @@
 # LAB ASSIGNMENT1
 
-## Team Members
+### ## Team Members
 ### Pravalhika Kampally 
 ### Bhargavi Saipoojitha Chennupati - 6
 ### Joshmitha Tamareddy
@@ -118,6 +118,8 @@ We also used multiple inheritence in our class and we have created multiple inst
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code6.4.PNG?raw=true)
 
 ### OUTPUT SCREENSHOTS:
+
+It displays all the information about the person requested in our program.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/out6.PNG?raw=true)
 
