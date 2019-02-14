@@ -111,12 +111,18 @@ Program a code which download a webpage contains a table using Request library, 
 
 ### CODE SCREENSHOTS
 
+In this program we have used Beautiful Soap and Pandas and requests packages to read and get the state and capital names.
+It will create a file and store all the information regarding states and capitals.
+
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code5.PNG)
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code5.2.PNG)
 
 
 ### OUTPUT SCREENSHOTS
+
+When we run this program it stores all the states and capitals in pravs.html file.
+In pravs.html file it displays all the information of states and capitals.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/out5.PNG)
 
