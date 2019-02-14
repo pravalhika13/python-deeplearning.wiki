@@ -75,11 +75,15 @@ Given a string, find the longest substring without repeating characters along wi
 
 ### CODE SCREENSHOTS
 
+To find the longest substring without repeating characters we first find the length of the string and then and use the lastseen function to find the longest substring.
+
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code4.1.PNG?raw=true)
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code4.2.PNG?raw=true)
 
 ### OUTPUT SCREENSHOTS:
+We have given input as pwwkew.
+It displays the longest substring as wke and its length is 3.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output4.PNG?raw=true)
 
@@ -91,6 +95,7 @@ Write a python program to create any one of the following management systems.
 2. Library Management System(eg: Student, Book, Faculty, Department etc.)
 
 ### CODE SCREENSHOTS:
+
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code6.1.PNG)
 
