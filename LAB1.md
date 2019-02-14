@@ -1,4 +1,4 @@
-### Task1:
+### Question1:
 
 ### OBJECTIVE:
 
@@ -22,12 +22,13 @@ First it displays all the four choices.We need to select one among them.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/out1.PNG?raw=true)
 
-Intially we have selected option3 which dispalys total amount.It displays Zero as the deposit is not done.
-Next we have deposited,withdrawed and the displayed the current amount in our account.
+Initially we have selected option 3 which displays total amount.
+It displays Zero as the deposit is not done.
+Next we have performed the operations like deposit,withdraw and then displayed the net amount in our account.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output1.2.PNG?raw=true)
 
-### Task2
+### Question2
 
 ### OBJECTIVE:
 
@@ -35,13 +36,18 @@ We have to take a list of Tuples and create a Dictionary with keys as names and 
 
 ### CODE SCREENSHOTS
 
+We have created Six tuples and then sorted the tuples in dictionary form using convert function.
+
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code2.PNG?raw=true)
 
 ### OUTPUT SCREENSHOTS
 
+In output first we have displayed the names and values in tuple form which we have given originally.
+And then we have displayed the tuples in sorted order in dictionary form.
+
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output2.PNG?raw=true)
 
-### Task 3
+### Question 3
 
 ### OBJECTIVE
 
