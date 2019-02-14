@@ -10,7 +10,7 @@ Initially all the values are set to zero and 4 choices for deposit, withdrawl, b
 
 In deposit case, net amount is calculated with adding deposit to previous balance.
 
-In Withdrawl case, net amount is calculated such that it has to be deducted from previous balance.
+In Withdrawl case, net amount is calculated in a way that it is deducted from previous balance.
 
 And third choice to print the total balance.
 
