@@ -28,7 +28,7 @@ Next we have performed the operations like deposit,withdraw and then displayed t
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output1.2.PNG?raw=true)
 
-### Question2
+### Question 2
 
 ### OBJECTIVE:
 
@@ -51,15 +51,19 @@ And then we have displayed the tuples in sorted order in dictionary form.
 
 ### OBJECTIVE
 
-We have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending both the classes.Also find the list of students who are not common in both the classes. Print the both lists. 
+We have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending both the classes.Also find the list of students who are not common in both the classes.
 
 ### CODE SCREENSHOTS
+
+We have created two lists and then we have to enter the number of students in python and web and then we have used intersection function to find the students common in both classes.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code3.1.PNG?raw=true)
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code3.2.PNG?raw=true)
 
 ### OUTPUT SCREENSHOTS
+
+We have given 4 students names in python class and 5 student names in web class and found the common and uncommon students in both classes.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/output3.PNG?raw=true)
 
