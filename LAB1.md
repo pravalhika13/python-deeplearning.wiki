@@ -112,7 +112,7 @@ Program a code which download a webpage contains a table using Request library, 
 ### CODE SCREENSHOTS
 
 In this program we have used Beautiful Soap and Pandas and requests packages to read and get the state and capital names.
-It will create a file and store all the information regarding states and capitals.
+It parses the html file and finds the table headers from the page and iterate through the headers and display the headers in a text format and store the information in a given html file.It iterates through each row and store the information in the specified file.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code5.PNG)
 
