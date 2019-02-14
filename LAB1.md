@@ -36,7 +36,7 @@ We have to take a list of Tuples and create a Dictionary with keys as names and 
 
 ### CODE SCREENSHOTS
 
-We have created Six tuples and then sorted the tuples in dictionary form using convert function.
+We have created Six tuples and then used the convert function to store them in dictionary form in a sorted order.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code2.PNG?raw=true)
 
