@@ -1,3 +1,12 @@
+
+#                                          ###        LAB ASSIGNMENT1
+
+## Team Members
+### Pravalhika Kampally 
+### Bhargavi Saipoojitha Chennupati - 6
+### Joshmitha Tamareddy
+
+
 ### Question1:
 
 ### OBJECTIVE:
