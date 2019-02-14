@@ -1,5 +1,4 @@
-
-#                                          ###        LAB ASSIGNMENT1
+# LAB ASSIGNMENT1
 
 ## Team Members
 ### Pravalhika Kampally 
