@@ -104,6 +104,10 @@ Write a python program to create any one of the following management systems.
 
 ### CODE SCREENSHOTS:
 
+We have created five classes person,flight,Employee,Ticket,Passenger.
+And we have used init in all the classes.
+We have used inheritence, a super class.
+We also used multiple inheritence in our class and we have created multiple instances for all the classes.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab1/documentation/code6.1.PNG)
 
