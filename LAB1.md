@@ -1,6 +1,6 @@
 # LAB ASSIGNMENT1
 
-### ## Team Members
+# Team Members
 ### Pravalhika Kampally 
 ### Bhargavi Saipoojitha Chennupati - 6
 ### Joshmitha Tamareddy
