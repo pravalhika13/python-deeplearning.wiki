@@ -12,8 +12,14 @@ To Perform exploratory data analysis on the data set (like Handling null values,
 First we load the dataset using pandas and then perform exploratory data analysis on the dataset. We have identified the null values in the train set and then fill the missing or null values with mean column values in the train set and then we remove the features that are not correlated to the target class.
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(38).png?raw=true)
+
+We evaluate the model based on the test data and then we perform Naive Baye's,svm,knn on the test data.
+
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(39).png?raw=true)
+
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(40).png?raw=true)
+
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(41).png?raw=true)
+
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(42).png?raw=true)
 
