@@ -23,3 +23,12 @@ We evaluate the model based on the test data and then we perform Naive Baye's,sv
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(42).png?raw=true)
 
+### Output Screenshots
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(43).png?raw=true)
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(44).png?raw=true)
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(45).png?raw=true)
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(46).png?raw=true)
