@@ -1,0 +1,12 @@
+# LAB ASSIGNMENT 2
+# Team Members
+## Pravalhika Kampally - 15
+## Bhargavi Saipoojitha Chennupati - 6
+## Joshmitha Tammareddy - 36
+
+## Task 1
+### Objective:
+To Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) and also apply three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives better result. 
+
+### Code Screenshots
+First we load the dataset using pandas and then perform exploratory data analysis on the dataset. We have identified the null values in the train set and then fill the missing or null values with mean column values in the train set and then we remove the features that are not correlated to the target class.
