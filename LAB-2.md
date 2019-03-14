@@ -50,3 +50,50 @@ Applying K-means on the data set and visualize the clusters using seaborn and Re
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(50).png?raw=true)
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(51).png?raw=true)
+
+CODE 3:
+Importing all the required packages and reading the data from the specific file provided.
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/code3.1.PNG?raw=true)
+
+Applying word tokenization to extract each word from the text related to specific file.
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/code3.2.PNG?raw=true)
+
+Lemmatization:  It links words with similar meaning to one word.
+WordNetLemmatizer is the function applied or given to the lemmatizer variable. Given for loop so that it iterates and checks on each word and appends it to the list.
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/code3.3.PNG?raw=true)
+
+Applying trigramOutput is defined and we are fetching using "ngrams" method and iterating it and appending to the list
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/code3.4.PNG?raw=true)
+
+Using sentence tokenization to get sentences.
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/code3.5.PNG?raw=true)
+
+OUTPUT:
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/output3.PNG?raw=true)
+
+CODE 4:
+
+Import all the packages required and data is read into the variable dataset.
+
+dataset.describe() is the function used know the columns defined for the given dataset.
+
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/code4.PNG?raw=true)
+
+
+OUTPUT:
+
+Output before EDA
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/output4.1.PNG?raw=true)
+
+output after EDA
+
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/output4.2.PNG?raw=true)
