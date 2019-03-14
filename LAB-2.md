@@ -44,3 +44,9 @@ Applying K-means on the data set and visualize the clusters using seaborn and Re
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(48).png?raw=true)
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(49).png?raw=true)
+
+### output screenshots
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(50).png?raw=true)
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(51).png?raw=true)
