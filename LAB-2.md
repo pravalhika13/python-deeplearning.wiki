@@ -32,3 +32,15 @@ We evaluate the model based on the test data and then we perform Naive Baye's,sv
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(45).png?raw=true)
 
 ![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(46).png?raw=true)
+
+### Task2
+### Objective
+Applying K-means on the data set and visualize the clusters using seaborn and Reporting which K is the best using the elbow method also Evaluation with silhouette score for unsupervised approaches.
+
+### Code Screenshots
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(47).png?raw=true)
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(48).png?raw=true)
+
+![](https://github.com/pravalhika13/python-deeplearning/blob/master/lab2/documentation/Screenshot%20(49).png?raw=true)
